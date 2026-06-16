@@ -1,0 +1,13 @@
+python -m alarm_clock.cli add 07:00 --label Gym
+
+python -m alarm_clock.cli add 09:00 --label Standup --recurring
+
+python -m alarm_clock.cli list
+
+python -m alarm_clock.cli disable 1
+
+python -m alarm_clock.cli enable 1
+
+python -m alarm_clock.cli delete 2
+
+python -m alarm_clock.cli run
